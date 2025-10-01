@@ -1,0 +1,72 @@
+#about{
+    text-align: center;
+    color: darksalmon;
+    font-weight: bold;
+    font-size: 50px;
+
+}
+
+.paragraph{
+    font-style: italic;
+
+}
+
+#division1{
+    background-color: darksalmon;
+    color: white;
+    margin: 40px;
+    padding: 30px;
+    border-radius: 50px;
+}
+
+#division1:hover{
+    background-color: #00009e;
+}
+
+#division1 button{
+    background-color: #e8e82f;
+    width: 100px;
+    height: 30px;
+    color: #000000;
+    border-radius: 50px;
+    display: block;
+    margin: 0 auto;
+}
+
+#division1 button:hover{
+    opacity: 0.8;
+}
+
+#mercedes{
+    display: flex;
+    margin: 20px;
+}
+
+#image{
+    margin-right: 20px;
+    display: block;
+    width: 200px;
+    height: 200px;
+    clip-path: circle(50%);
+
+
+
+}
+
+#courses{
+    display: flex;
+}
+
+.sub{
+    text-align: center;
+    background-color: darksalmon;
+    margin-right: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #140277;
+    color: white;
+}
+
+.sub:hover{
+    background-color: #00009e;
+}

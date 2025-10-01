@@ -1,0 +1,30 @@
+img{
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+hr{
+   color: aqua;
+}
+
+h1{
+    text-align: center;
+}
+
+h3{
+    color: rgba(233, 150, 122, 0.75);
+}
+
+p{
+    font-weight: bold;
+}
+
+body{
+    padding-left: 370px;
+    padding-right: 370px;
+    background-color: rgb(246, 241, 240);
+}

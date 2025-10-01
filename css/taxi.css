@@ -1,0 +1,13 @@
+#level{
+    display: flex;
+}
+
+ul{
+    list-style-type: disc;
+    text-align: left;
+
+}
+
+p{
+    font-weight: bold;
+}

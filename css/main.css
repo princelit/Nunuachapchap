@@ -1,0 +1,25 @@
+h1{
+    color: #ffffff;
+    font-size: 60px;
+    background-color: #000000;
+    text-align: center;
+    line-height: 100px;
+    text-shadow: 8px 8px 6px #e47171;
+}
+
+h1:hover{
+    background-color: darkred;
+}
+
+p{
+    font-weight: bold;
+    font-style: italic;
+}
+
+img{
+    width: 320px;
+    height: 320px;
+}
+img:hover{
+    opacity: 0.8;
+}

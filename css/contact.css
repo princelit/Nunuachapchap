@@ -1,0 +1,101 @@
+body{
+    background-color: rebeccapurple;
+    display: flex;
+    margin: 0;
+    justify-content: center;
+    align-content: center;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    border-radius: 3px;
+    margin-bottom: 40px;
+    margin-top: 80px;
+    box-shadow: 0 0 15px #100101;
+    height: 520px;
+    width: 1000px;
+    background-color: white;
+}
+
+.left{
+    background-color: aqua;
+    color: white;
+    padding: 40px;
+    width: 50%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.left h2{
+    margin-top: 0;
+    margin-bottom: 4px;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.left p{
+    font-size: 15px;
+    margin-top: 0;
+    line-height: 1.5;
+}
+
+.right{
+    padding: 40px;
+    width: 50%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.right h2{
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: bolder;
+    text-align: center;
+    font-size: 45px;
+}
+
+.right p{
+    font-size: 15px;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.right input, textarea{
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 14px;
+    width: 100%;
+    background-color: #c8c5c5;
+    resize: vertical;
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+
+.right textarea{
+    resize: vertical;
+    overflow: auto;
+}
+
+.right button{
+    background-color: #11acd3;
+    border: none;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    width: 120px;
+    align-self: center;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.right button:hover{
+    background-color: #0e8ca0;
+}
